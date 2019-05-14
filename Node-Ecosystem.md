@@ -1,0 +1,1 @@
+An important note to remember, and the main reason it works so well with HTML, is that all of Node's built in functions are asynchronous by default.  One would need to specifically use a synchronous version of a method in order to interrupt  Node's process.  In this sense Node runs as a server.  Any physical machine or virtual container that is running Node is then a 'server'.
