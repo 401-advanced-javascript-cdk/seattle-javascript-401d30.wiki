@@ -12,6 +12,9 @@ An empty buffer of a specific length can be created with Buffer.alloc().  If jus
 let buffer = Buffer.alloc(5);
 console.log(buffer); // <Buffer 00 00 00 00 00>
 ```
-
-
+Buff.alloc() can also take a value parameter and an encoding parameter, and fill the Buffer up to the length provided.  Anything beyond the buffer's length will be dropped.
+```
+let buffer = Buffer.alloc(5, '1234567890', 'utf8');
+console.log(buffer); // <Buffer 12 34 56 78 90>
+```
 
