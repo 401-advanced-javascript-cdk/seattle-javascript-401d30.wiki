@@ -33,7 +33,7 @@ There are many models and queries that can have pre and post hooks applied.  Her
 'validate'
 'save'
 'remove'
-'init'
+'init' (this fires when the collection is initialized and is always synchronous)
 'find'
 'findOneAndUpdate'
 'findOneAndDelete'
