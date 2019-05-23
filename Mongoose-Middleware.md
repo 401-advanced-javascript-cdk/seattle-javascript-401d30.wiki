@@ -30,7 +30,7 @@ categories.post('save', async () => {
 
 There are many models and queries that can have pre and post hooks applied.  Here are some of the more common ones:
 ```
-'validate
+'validate'
 'save'
 'remove'
 'init'
