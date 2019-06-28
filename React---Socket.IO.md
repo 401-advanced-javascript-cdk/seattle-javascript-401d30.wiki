@@ -1,0 +1,3 @@
+Integrating Socket.IO into React is not too different than with Express or standard HTTP with Node.  A server and client are defined that contain functions to connect them together, and events to listen for are nested inside of this.  The server is virtually identical.  It doesn't need to be embedded into a Component in order to work.  The client is usually defined in a seperate file, and exported as a functional component.  The payload from an event should pass through a callback function so it can be retrieved.
+
+From here, any component can impirt the client component.
