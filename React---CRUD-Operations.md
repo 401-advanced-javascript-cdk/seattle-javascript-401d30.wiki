@@ -21,7 +21,8 @@ The action passes through thunk middleware.  It sees that it's a function, so th
 actions.js
 
 export const sendPostData = postData => store => {
-  return superagent.get(API_URL)
+  return superagent.post(API_URL)
+    .send(postData)
     .then(response => {
       return store.dispatch(sendResults(response))
     })
